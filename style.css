@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+
+h1{
+    font-family: "Krona One", sans-serif;
+    font-size: 40px;
+}
+
+p{
+    font-family: "Montserrat", sans-serif;
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.apresentacao{
+    display: flex;
+    align-items: center;
+    margin: 70px 120px;
+    justify-content: space-between;
+}
+
+body{
+    background-color: black;
+    color: aliceblue;
+}
+
+.texto1{
+    font-size: 30px;
+}
+
+.texto2{
+    font-size: 17px;
+}
+
+.apresentacao{
+    display: flex;
+    justify-content: space-between;
+}
+
+.apresentacao-links{
+    width: auto;
+    background-color: rgb(255, 255, 255);
+    margin: 0px;
+    text-align: center;
+    border-radius: 8px;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 12px 24px;
+    display: inline-block;
+}
+
+.conteudo{
+    width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 20px;
+}
+
+.apresentacao-links:hover{
+    text-decoration: underline;
+    font-size: 20px;
+}
+    
+.apresentacao-link{
+    display: flex;
+    gap: 20px;
+}
+
+.titulo-destaque1{
+    color: red
+}
+
+img{
+    border-radius: 20px;
+    box-shadow: 4px 4px 4px;
+    margin: 15px;
+    width: 600px;
+}
